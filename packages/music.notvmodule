@@ -1,0 +1,1 @@
+{"format":1,"manifest":{"id":"music","version":"1.0.1","title":"音乐","subtitle":"本机音乐库 · 配置音乐源后使用 · 不使用服务器","symbol":"music.note.list","kind":"music","tint":"#d95bb0","entry":"native","login":"none","protocol":1,"update":{"url":"https://raw.githubusercontent.com/suyun888/notv-modules-public/main/packages/music.notvmodule","automatic":true}},"files":{}}
