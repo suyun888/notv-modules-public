@@ -5,7 +5,7 @@ Notv tvOS / iOS 的公开模块导入包与索引。模块源码仍保存在私�
 公开包默认直连各模块原始上游域名，不内嵌 RENNET 中转。需要代理时，在 Notv 的模块设置里为对应模块填写 HTTP 代理地址（`http://主机:端口`），模块自己的请求会走该代理。
 
 - `mytv` 不发布，因此本仓库不包含 mytv 模块包。
-- `music` 为原生音乐模块，通过导入更新到 1.0.1。
+- `music` 为独立音乐模块，模块自行请求上游并通过本地流接口输出音频；在模块详情配置 HTTP 代理后，搜索、取链与音频数据均走该代理。
 - `xptv` 使用原 MacCMS 上游源与用户代理，不再固定经 RENNET 中转。
 - 口水包 0.2.7 随包提供人设、复盘指令和头像画面，图标样式由模块声明，不再与 App 绑定。tvOS 2.1.6 (130) 起，在「设置 → 模块 → 口水包 → 配置」填写模型接口、模型名和 API Key。模块详情中的代理应用于模型请求和连接测试。
 
@@ -20,7 +20,7 @@ Notv tvOS / iOS 的公开模块导入包与索引。模块源码仍保存在私�
 | 虎牙直播 | 1.3.1 | live | https://raw.githubusercontent.com/suyun888/notv-modules-public/main/packages/huya.notvmodule |
 | 麻豆社 | 1.0.4 | vod | https://raw.githubusercontent.com/suyun888/notv-modules-public/main/packages/madou.notvmodule |
 | 腾讯视频 | 1.0.0 | vod | https://raw.githubusercontent.com/suyun888/notv-modules-public/main/packages/tencent.notvmodule |
-| 音乐 | 1.0.1 | music | https://raw.githubusercontent.com/suyun888/notv-modules-public/main/packages/music.notvmodule |
+| 音乐 | 1.1.0 | music | https://raw.githubusercontent.com/suyun888/notv-modules-public/main/packages/music.notvmodule |
 | XPTV 点播 | 1.0.2 | vod | https://raw.githubusercontent.com/suyun888/notv-modules-public/main/packages/xptv.notvmodule |
 | 口水包 | 0.2.7 | AI 陪看 | https://raw.githubusercontent.com/suyun888/notv-modules-public/main/packages/ai-pet.notvmodule |
 
@@ -30,6 +30,6 @@ Notv tvOS / iOS 的公开模块导入包与索引。模块源码仍保存在私�
 
 ## 代理说明
 
-- 哔哩哔哩、红果、黄果、Hentaimama、虎牙、麻豆社、腾讯视频、XPTV 均由模块自行请求上游；在 Notv 模块详情里配置 HTTP 代理后，模块通过 `data_dir/proxy.txt` 读取该代理。
+- 哔哩哔哩、红果、黄果、Hentaimama、虎牙、麻豆社、腾讯视频、XPTV、音乐 均由模块自行请求上游；在 Notv 模块详情里配置 HTTP 代理后，模块通过 `data_dir/proxy.txt` 读取该代理。
 - 红果使用宿主内置的红果本机引擎，当前引擎不读取模块代理。
 - 所有包均不包含 `relay.json`、`proxy.txt`、Cookie 或登录数据。
