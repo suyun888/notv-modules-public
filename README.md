@@ -7,6 +7,7 @@ Notv tvOS / iOS 的公开模块导入包与索引。模块源码仍保存在私�
 - `mytv` 不发布，因此本仓库不包含 mytv 模块包。
 - `music` 为原生音乐模块，通过导入更新到 1.0.1。
 - `xptv` 使用原 MacCMS 上游源与用户代理，不再固定经 RENNET 中转。
+- 口水包 0.2.6 随包提供人设、复盘指令和头像。tvOS 2.1.6 (130) 起，在「设置 → 模块 → 口水包 → 配置」填写模型接口、模型名和 API Key。模块详情中的代理应用于模型请求和连接测试。
 
 ## 导入 / 更新链接
 
@@ -21,7 +22,7 @@ Notv tvOS / iOS 的公开模块导入包与索引。模块源码仍保存在私�
 | 腾讯视频 | 1.0.0 | vod | https://raw.githubusercontent.com/suyun888/notv-modules-public/main/packages/tencent.notvmodule |
 | 音乐 | 1.0.1 | music | https://raw.githubusercontent.com/suyun888/notv-modules-public/main/packages/music.notvmodule |
 | XPTV 点播 | 1.0.2 | vod | https://raw.githubusercontent.com/suyun888/notv-modules-public/main/packages/xptv.notvmodule |
-| 口水包 | 0.2.5 | vod | https://raw.githubusercontent.com/suyun888/notv-modules-public/main/packages/ai-pet.notvmodule |
+| 口水包 | 0.2.6 | AI 陪看 | https://raw.githubusercontent.com/suyun888/notv-modules-public/main/packages/ai-pet.notvmodule |
 
 也可以在 Notv 的模块管理里填入对应 `.notvmodule` 链接导入；已启用自动更新的模块会在版本提高时从同一仓库更新。
 

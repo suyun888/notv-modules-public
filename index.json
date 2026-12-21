@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "generatedAt": "2026-12-21T04:56:28Z",
+  "generatedAt": "2026-12-21T06:30:18Z",
   "baseURL": "https://raw.githubusercontent.com/suyun888/notv-modules-public/main/packages/",
   "modules": [
     {
@@ -87,11 +87,11 @@
     {
       "id": "notv-ai-pet",
       "name": "ai-pet",
-      "version": "0.2.5",
+      "version": "0.2.6",
       "file": "packages/ai-pet.notvmodule",
       "url": "https://raw.githubusercontent.com/suyun888/notv-modules-public/main/packages/ai-pet.notvmodule",
-      "size": 709890,
-      "sha256": "140b3e9f96815ee81253771fce644678e4eb837e0a35c7719deba6e65487b68c"
+      "size": 717045,
+      "sha256": "9b319e24ee28b62acccc89ac4e075ce84ad1d1ed375c5fa237e52158cadcee82"
     }
   ]
 }
