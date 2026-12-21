@@ -14,7 +14,7 @@ Notv tvOS / iOS 的公开模块导入包与索引。模块源码仍保存在私�
 | 模块 | 版本 | 类型 | 导入链接 |
 | --- | --- | --- | --- |
 | 哔哩哔哩 | 1.0.0 | vod | https://raw.githubusercontent.com/suyun888/notv-modules-public/main/packages/bilibili.notvmodule |
-| 红果短剧 | 1.0.1 | vod | https://raw.githubusercontent.com/suyun888/notv-modules-public/main/packages/hongguo.notvmodule |
+| 红果短剧 | 1.0.2 | vod | https://raw.githubusercontent.com/suyun888/notv-modules-public/main/packages/hongguo.notvmodule |
 | 黄果短剧 | 1.2.1 | vod | https://raw.githubusercontent.com/suyun888/notv-modules-public/main/packages/huangguo.notvmodule |
 | Hentaimama | 1.0.1 | vod | https://raw.githubusercontent.com/suyun888/notv-modules-public/main/packages/hentaimama.notvmodule |
 | 虎牙直播 | 1.3.1 | live | https://raw.githubusercontent.com/suyun888/notv-modules-public/main/packages/huya.notvmodule |
@@ -31,5 +31,5 @@ Notv tvOS / iOS 的公开模块导入包与索引。模块源码仍保存在私�
 ## 代理说明
 
 - 哔哩哔哩、红果、黄果、Hentaimama、虎牙、麻豆社、腾讯视频、XPTV、音乐 均由模块自行请求上游；在 Notv 模块详情里配置 HTTP 代理后，模块通过 `data_dir/proxy.txt` 读取该代理。
-- 红果使用宿主内置的红果本机引擎，当前引擎不读取模块代理。
+- 红果短剧 1.0.2 起由模块自带本机播放引擎、目录扩展、证书与加密依赖，不再依赖宿主内置组件；当前引擎不读取模块代理。
 - 所有包均不包含 `relay.json`、`proxy.txt`、Cookie 或登录数据。

@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "generatedAt": "2026-12-21T08:26:09Z",
+  "generatedAt": "2026-12-21T09:36:16Z",
   "baseURL": "https://raw.githubusercontent.com/suyun888/notv-modules-public/main/packages/",
   "modules": [
     {
@@ -15,11 +15,11 @@
     {
       "id": "hongguo",
       "name": "hongguo",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "file": "packages/hongguo.notvmodule",
       "url": "https://raw.githubusercontent.com/suyun888/notv-modules-public/main/packages/hongguo.notvmodule",
-      "size": 53022,
-      "sha256": "e6997d8680043704bae0c1c8716a86804dabe3dfb41634c340440b0bac132dc2"
+      "size": 711909,
+      "sha256": "781e43e7c7626687384d242e32edcf3e6e691266b2e415e4510be9f25c6974b3"
     },
     {
       "id": "huangguo",
