@@ -5,7 +5,7 @@
   "modules": [
     {
       "id": "bilibili",
-      "name": "bilibili",
+      "name": "*****",
       "version": "1.0.7",
       "file": "packages/bilibili.notvmodule",
       "url": "https://raw.githubusercontent.com/suyun888/notv-modules-public/main/packages/bilibili.notvmodule",
@@ -14,7 +14,7 @@
     },
     {
       "id": "hongguo",
-      "name": "hongguo",
+      "name": "*****",
       "version": "1.0.2",
       "file": "packages/hongguo.notvmodule",
       "url": "https://raw.githubusercontent.com/suyun888/notv-modules-public/main/packages/hongguo.notvmodule",
@@ -23,7 +23,7 @@
     },
     {
       "id": "huangguo",
-      "name": "huangguo",
+      "name": "*****",
       "version": "1.2.1",
       "file": "packages/huangguo.notvmodule",
       "url": "https://raw.githubusercontent.com/suyun888/notv-modules-public/main/packages/huangguo.notvmodule",
@@ -32,7 +32,7 @@
     },
     {
       "id": "hentaimama",
-      "name": "hentaimama",
+      "name": "*****",
       "version": "1.0.1",
       "file": "packages/hentaimama.notvmodule",
       "url": "https://raw.githubusercontent.com/suyun888/notv-modules-public/main/packages/hentaimama.notvmodule",
@@ -41,7 +41,7 @@
     },
     {
       "id": "huya",
-      "name": "huya",
+      "name": "*****",
       "version": "1.3.1",
       "file": "packages/huya.notvmodule",
       "url": "https://raw.githubusercontent.com/suyun888/notv-modules-public/main/packages/huya.notvmodule",
@@ -50,7 +50,7 @@
     },
     {
       "id": "madou",
-      "name": "madou",
+      "name": "*****",
       "version": "1.0.4",
       "file": "packages/madou.notvmodule",
       "url": "https://raw.githubusercontent.com/suyun888/notv-modules-public/main/packages/madou.notvmodule",
@@ -59,7 +59,7 @@
     },
     {
       "id": "tencent",
-      "name": "tencent",
+      "name": "*****",
       "version": "1.0.9",
       "file": "packages/tencent.notvmodule",
       "url": "https://raw.githubusercontent.com/suyun888/notv-modules-public/main/packages/tencent.notvmodule",
@@ -68,7 +68,7 @@
     },
     {
       "id": "music",
-      "name": "music",
+      "name": "*****",
       "version": "1.1.0",
       "file": "packages/music.notvmodule",
       "url": "https://raw.githubusercontent.com/suyun888/notv-modules-public/main/packages/music.notvmodule",
@@ -77,7 +77,7 @@
     },
     {
       "id": "xptv",
-      "name": "xptv",
+      "name": "*****",
       "version": "1.0.2",
       "file": "packages/xptv.notvmodule",
       "url": "https://raw.githubusercontent.com/suyun888/notv-modules-public/main/packages/xptv.notvmodule",
@@ -86,7 +86,7 @@
     },
     {
       "id": "notv-ai-pet",
-      "name": "ai-pet",
+      "name": "*****",
       "version": "0.2.7",
       "file": "packages/ai-pet.notvmodule",
       "url": "https://raw.githubusercontent.com/suyun888/notv-modules-public/main/packages/ai-pet.notvmodule",
