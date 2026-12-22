@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "generatedAt": "2026-12-22T13:57:38Z",
+  "generatedAt": "2026-12-22T14:07:30Z",
   "baseURL": "https://raw.githubusercontent.com/suyun888/notv-modules-public/main/packages/",
   "modules": [
     {
@@ -60,11 +60,11 @@
     {
       "id": "tencent",
       "name": "tencent",
-      "version": "1.0.6",
+      "version": "1.0.7",
       "file": "packages/tencent.notvmodule",
       "url": "https://raw.githubusercontent.com/suyun888/notv-modules-public/main/packages/tencent.notvmodule",
-      "size": 354126,
-      "sha256": "36b2ad99adc7e7c2338518e62d9c98cd4ba5d7990ece5350f3ef2ad82de34165"
+      "size": 355057,
+      "sha256": "ff94dd4fc49477f5867e4a622267ba94db89cdc928ce5d8aca789e79d6930303"
     },
     {
       "id": "music",
