@@ -13,7 +13,7 @@ Notv tvOS / iOS 的公开模块导入包与索引。模块源码仍保存在私�
 
 | 模块 | 版本 | 类型 | 导入链接 |
 | --- | --- | --- | --- |
-| 哔哩哔哩 | 1.0.0 | vod | https://raw.githubusercontent.com/suyun888/notv-modules-public/main/packages/bilibili.notvmodule |
+| 哔哩哔哩 | 1.0.2 | vod | https://raw.githubusercontent.com/suyun888/notv-modules-public/main/packages/bilibili.notvmodule |
 | 红果短剧 | 1.0.2 | vod | https://raw.githubusercontent.com/suyun888/notv-modules-public/main/packages/hongguo.notvmodule |
 | 黄果短剧 | 1.2.1 | vod | https://raw.githubusercontent.com/suyun888/notv-modules-public/main/packages/huangguo.notvmodule |
 | Hentaimama | 1.0.1 | vod | https://raw.githubusercontent.com/suyun888/notv-modules-public/main/packages/hentaimama.notvmodule |
