@@ -1,16 +1,16 @@
 {
   "format": 1,
-  "generatedAt": "2026-12-22T13:40:01Z",
+  "generatedAt": "2026-12-22T13:48:05Z",
   "baseURL": "https://raw.githubusercontent.com/suyun888/notv-modules-public/main/packages/",
   "modules": [
     {
       "id": "bilibili",
       "name": "bilibili",
-      "version": "1.0.4",
+      "version": "1.0.5",
       "file": "packages/bilibili.notvmodule",
       "url": "https://raw.githubusercontent.com/suyun888/notv-modules-public/main/packages/bilibili.notvmodule",
       "size": 338216,
-      "sha256": "83578d9924e5a591131466292f928b3f31b649fb623027d62a4f713c7fa19755"
+      "sha256": "1eca42651e1973bfc163ba64d0b9a5b22c327a3f9525238a29a04347fb2d8496"
     },
     {
       "id": "hongguo",
