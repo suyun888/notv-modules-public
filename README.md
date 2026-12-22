@@ -5,6 +5,7 @@ Notv tvOS / iOS 的公开模块导入包与索引。模块源码仍保存在私�
 公开包默认直连各模块原始上游域名，不内嵌 RENNET 中转。需要代理时，在 Notv 的模块设置里为对应模块填写 HTTP 代理地址（`http://主机:端口`），模块自己的请求会走该代理。
 
 - `mytv` 不发布，因此本仓库不包含 mytv 模块包。
+- 哔哩哔哩 1.0.3 与腾讯视频 1.0.4 随包携带 CA 根证书，修复 tvOS 上嵌入 Python 校验证书失败导致的「无法连接网络」。
 - `music` 为独立音乐模块，模块自行请求上游并通过本地流接口输出音频；在模块详情配置 HTTP 代理后，搜索、取链与音频数据均走该代理。
 - `xptv` 使用原 MacCMS 上游源与用户代理，不再固定经 RENNET 中转。
 - 口水包 0.2.7 随包提供人设、复盘指令和头像画面，图标样式由模块声明，不再与 App 绑定。tvOS 2.1.6 (130) 起，在「设置 → 模块 → 口水包 → 配置」填写模型接口、模型名和 API Key。模块详情中的代理应用于模型请求和连接测试。
@@ -13,13 +14,13 @@ Notv tvOS / iOS 的公开模块导入包与索引。模块源码仍保存在私�
 
 | 模块 | 版本 | 类型 | 导入链接 |
 | --- | --- | --- | --- |
-| 哔哩哔哩 | 1.0.2 | vod | https://raw.githubusercontent.com/suyun888/notv-modules-public/main/packages/bilibili.notvmodule |
+| 哔哩哔哩 | 1.0.3 | vod | https://raw.githubusercontent.com/suyun888/notv-modules-public/main/packages/bilibili.notvmodule |
 | 红果短剧 | 1.0.2 | vod | https://raw.githubusercontent.com/suyun888/notv-modules-public/main/packages/hongguo.notvmodule |
 | 黄果短剧 | 1.2.1 | vod | https://raw.githubusercontent.com/suyun888/notv-modules-public/main/packages/huangguo.notvmodule |
 | Hentaimama | 1.0.1 | vod | https://raw.githubusercontent.com/suyun888/notv-modules-public/main/packages/hentaimama.notvmodule |
 | 虎牙直播 | 1.3.1 | live | https://raw.githubusercontent.com/suyun888/notv-modules-public/main/packages/huya.notvmodule |
 | 麻豆社 | 1.0.4 | vod | https://raw.githubusercontent.com/suyun888/notv-modules-public/main/packages/madou.notvmodule |
-| 腾讯视频 | 1.0.0 | vod | https://raw.githubusercontent.com/suyun888/notv-modules-public/main/packages/tencent.notvmodule |
+| 腾讯视频 | 1.0.4 | vod | https://raw.githubusercontent.com/suyun888/notv-modules-public/main/packages/tencent.notvmodule |
 | 音乐 | 1.1.0 | music | https://raw.githubusercontent.com/suyun888/notv-modules-public/main/packages/music.notvmodule |
 | XPTV 点播 | 1.0.2 | vod | https://raw.githubusercontent.com/suyun888/notv-modules-public/main/packages/xptv.notvmodule |
 | 口水包 | 0.2.7 | AI 陪看 | https://raw.githubusercontent.com/suyun888/notv-modules-public/main/packages/ai-pet.notvmodule |
