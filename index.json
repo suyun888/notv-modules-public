@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "generatedAt": "2026-12-24T15:33:20Z",
+  "generatedAt": "2026-12-24T15:55:51Z",
   "baseURL": "https://raw.githubusercontent.com/suyun888/notv-modules-public/main/packages/",
   "modules": [
     {
@@ -69,20 +69,20 @@
     {
       "id": "music",
       "name": "*****",
-      "version": "1.2.1",
+      "version": "1.2.2",
       "file": "packages/music.notvmodule",
       "url": "https://raw.githubusercontent.com/suyun888/notv-modules-public/main/packages/music.notvmodule",
-      "size": 314321,
-      "sha256": "e59b6d8c8299b046a93a734ca6edff6925061c72a7460e3f96f40ad4526bf06d"
+      "size": 316351,
+      "sha256": "69de0d609f822a23d74eeeb196179e2e89953ca7e8856a18ebaccf9a8dcef84f"
     },
     {
       "id": "xptv",
       "name": "*****",
-      "version": "1.0.4",
+      "version": "1.1.0",
       "file": "packages/xptv.notvmodule",
       "url": "https://raw.githubusercontent.com/suyun888/notv-modules-public/main/packages/xptv.notvmodule",
-      "size": 285988,
-      "sha256": "151bbd16b9563139f2f7bc020d7fac6b201fa0cea8a58c37fd02b47dd54700e4"
+      "size": 304480,
+      "sha256": "c0b82b7f795b370c3f5667b64935b1bf314b5dc9e4609226f40763d8d5de1b28"
     },
     {
       "id": "notv-ai-pet",

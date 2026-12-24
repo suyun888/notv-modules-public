@@ -7,7 +7,7 @@ Notv tvOS / iOS 的公开模块导入包与索引。模块源码仍保存在私�
 - `mytv` 不发布，因此本仓库不包含 mytv 模块包。
 - ***** 1.0.7 与 ***** 1.0.9 随包携带 CA 根证书，修复 tvOS 上嵌入 Python 校验证书失败导致的「无法连接网络」。***** 会员最高清晰度（1080P+/4K）通过模块本机 HLS 代理输出，播放拉取并发调整为 4 路；***** 自动选择片源最高可用清晰度，并在模块内通过本机 MP4 中转按 4 路并发拉取，同一秒的弹幕按亚秒级依次滑入。两个模块的账号检测遇到短暂网络故障时自动重试，并回退到 24 小时内最近一次成功状态。***** QQ 与微信登录二维码遇到短暂网络故障或服务端异常时自动重试；***** 登录二维码放宽单次等待，沿用已缓存的访客 Cookie，遇到风控拒绝时补取访客 Cookie 重试，并把连接中断类协议错误纳入重试。
 - `music` 为独立音乐模块，模块自行请求上游并通过本地流接口输出音频；在模块详情配置 HTTP 代理后，搜索、取链与音频数据均走该代理。
-- `xptv` 使用原 MacCMS 上游源与用户代理，不再固定经 RENNET 中转。
+- `xptv` 1.1.0 将 17 个 MacCMS 站点聚合为单入口：搜索与分类跨站合并去重，详情按站点列出可用/失效线路并在打开时抽样探活首集地址；使用原 MacCMS 上游源与用户代理，不再固定经 RENNET 中转。
 - ***** 0.2.7 随包提供人设、复盘指令和头像画面，图标样式由模块声明，不再与 App 绑定。tvOS 2.1.6 (130) 起，在「设置 → 模块 → ***** → 配置」填写模型接口、模型名和 API Key。模块详情中的代理应用于模型请求和连接测试。
 
 ## 导入 / 更新链接
@@ -22,7 +22,7 @@ Notv tvOS / iOS 的公开模块导入包与索引。模块源码仍保存在私�
 | ***** | 1.0.5 | 视频点播 | https://raw.githubusercontent.com/suyun888/notv-modules-public/main/packages/madou.notvmodule |
 | ***** | 1.0.9 | 视频点播 | https://raw.githubusercontent.com/suyun888/notv-modules-public/main/packages/tencent.notvmodule |
 | ***** | 1.2.0 | 音乐 | https://raw.githubusercontent.com/suyun888/notv-modules-public/main/packages/music.notvmodule |
-| ***** | 1.0.2 | 视频点播 | https://raw.githubusercontent.com/suyun888/notv-modules-public/main/packages/xptv.notvmodule |
+| ***** | 1.1.0 | 视频点播 | https://raw.githubusercontent.com/suyun888/notv-modules-public/main/packages/xptv.notvmodule |
 | ***** | 0.2.7 | 人工智能陪看 | https://raw.githubusercontent.com/suyun888/notv-modules-public/main/packages/ai-pet.notvmodule |
 | bdj-menu | 0.3.0 | 蓝光菜单（实验） | https://raw.githubusercontent.com/suyun888/notv-modules-public/main/packages/bdj-menu.notvmodule |
 
