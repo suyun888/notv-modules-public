@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "generatedAt": "2026-12-22T14:34:49Z",
+  "generatedAt": "2026-12-24T14:07:05Z",
   "baseURL": "https://raw.githubusercontent.com/suyun888/notv-modules-public/main/packages/",
   "modules": [
     {
@@ -24,11 +24,11 @@
     {
       "id": "huangguo",
       "name": "*****",
-      "version": "1.2.1",
+      "version": "1.2.2",
       "file": "packages/huangguo.notvmodule",
       "url": "https://raw.githubusercontent.com/suyun888/notv-modules-public/main/packages/huangguo.notvmodule",
-      "size": 189171,
-      "sha256": "1644f65fa02b8147da0757994bb31e1f66422f9ab6360be54594d1aea7a3b9a2"
+      "size": 418841,
+      "sha256": "18761a5f8d835abe830368090f51dbbe80689ae14c99c614efef866e93060785"
     },
     {
       "id": "hentaimama",
@@ -92,6 +92,15 @@
       "url": "https://raw.githubusercontent.com/suyun888/notv-modules-public/main/packages/ai-pet.notvmodule",
       "size": 717077,
       "sha256": "8b068f8f122aec3d0d9c2c5e4f5be21cdd7dfe9b82439148271c7a1f0a129ace"
+    },
+    {
+      "id": "bdj-menu",
+      "name": "*****",
+      "version": "0.3.0",
+      "file": "packages/bdj-menu.notvmodule",
+      "url": "https://raw.githubusercontent.com/suyun888/notv-modules-public/main/packages/bdj-menu.notvmodule",
+      "size": 133148,
+      "sha256": "3e1a8f37cce1d96f93a80e4fa69dd71dc8aec4f5f680d0c51f401bcceb896e88"
     }
   ]
 }
