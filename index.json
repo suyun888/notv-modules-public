@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "generatedAt": "2026-12-24T14:07:05Z",
+  "generatedAt": "2026-12-24T14:31:29Z",
   "baseURL": "https://raw.githubusercontent.com/suyun888/notv-modules-public/main/packages/",
   "modules": [
     {
@@ -33,29 +33,29 @@
     {
       "id": "hentaimama",
       "name": "*****",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "file": "packages/hentaimama.notvmodule",
       "url": "https://raw.githubusercontent.com/suyun888/notv-modules-public/main/packages/hentaimama.notvmodule",
-      "size": 95077,
-      "sha256": "314baeb5905772fffeb5f613eec1be91d9b90857966f90a0208773547c7f66ee"
+      "size": 324209,
+      "sha256": "ac50c007e6d71f3edc0e8aacb0893bd27464e2ce7c827b25af339215982eedee"
     },
     {
       "id": "huya",
       "name": "*****",
-      "version": "1.3.1",
+      "version": "1.3.2",
       "file": "packages/huya.notvmodule",
       "url": "https://raw.githubusercontent.com/suyun888/notv-modules-public/main/packages/huya.notvmodule",
-      "size": 94135,
-      "sha256": "8365d1ffca8c3081227090129111d512fc029b834a6ff107f17fbf086e8d6715"
+      "size": 323000,
+      "sha256": "0d7babd5e01191fead2f993f772c7608bef0bac9993966dd40a1f22c088e94da"
     },
     {
       "id": "madou",
       "name": "*****",
-      "version": "1.0.4",
+      "version": "1.0.5",
       "file": "packages/madou.notvmodule",
       "url": "https://raw.githubusercontent.com/suyun888/notv-modules-public/main/packages/madou.notvmodule",
-      "size": 75943,
-      "sha256": "3b8129d268767c35811df2561bb9ed0a8173e1786badc248734be0b329f629b0"
+      "size": 305744,
+      "sha256": "b37cb6e4ea694756e9fc2ab5790f8c5210b55fcabea7846efed0e370f212ea9b"
     },
     {
       "id": "tencent",
@@ -69,11 +69,11 @@
     {
       "id": "music",
       "name": "*****",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "file": "packages/music.notvmodule",
       "url": "https://raw.githubusercontent.com/suyun888/notv-modules-public/main/packages/music.notvmodule",
-      "size": 68606,
-      "sha256": "890db9fb57b74a233f433f413e94c59b767637c87dfb493f2c9c2436de2b1e85"
+      "size": 297471,
+      "sha256": "45319c5d72f61c29702c1ad69e9ac1834f6c1bdf0aeac047fda27c23eb459637"
     },
     {
       "id": "xptv",
