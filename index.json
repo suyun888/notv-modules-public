@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "generatedAt": "2026-12-24T15:55:51Z",
+  "generatedAt": "2026-12-24T16:04:45Z",
   "baseURL": "https://raw.githubusercontent.com/suyun888/notv-modules-public/main/packages/",
   "modules": [
     {
@@ -69,11 +69,11 @@
     {
       "id": "music",
       "name": "*****",
-      "version": "1.2.2",
+      "version": "1.2.3",
       "file": "packages/music.notvmodule",
       "url": "https://raw.githubusercontent.com/suyun888/notv-modules-public/main/packages/music.notvmodule",
-      "size": 316351,
-      "sha256": "69de0d609f822a23d74eeeb196179e2e89953ca7e8856a18ebaccf9a8dcef84f"
+      "size": 321512,
+      "sha256": "3f8f71b50ecd8c6ba464d6e9040569b645c8f239ac4ae4bad364b616d9fe04b7"
     },
     {
       "id": "xptv",
