@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "generatedAt": "2026-12-26T10:15:11Z",
+  "generatedAt": "2026-12-26T12:20:32Z",
   "baseURL": "https://raw.githubusercontent.com/suyun888/notv-modules-public/main/packages/",
   "modules": [
     {
@@ -24,11 +24,11 @@
     {
       "id": "huangguo",
       "name": "*****",
-      "version": "1.2.5",
+      "version": "1.2.8",
       "file": "packages/huangguo.notvmodule",
       "url": "https://raw.githubusercontent.com/suyun888/notv-modules-public/main/packages/huangguo.notvmodule",
-      "size": 423364,
-      "sha256": "b284835f848fb8f985b0b38a67efac2266530d3528ea7f1063319c582405199a"
+      "size": 424937,
+      "sha256": "9087e7c4f081bc8069697abd19334075d0e3faa9d6f0f8379429a6301297ac27"
     },
     {
       "id": "hentaimama",
@@ -51,11 +51,11 @@
     {
       "id": "madou",
       "name": "*****",
-      "version": "1.0.5",
+      "version": "1.0.8",
       "file": "packages/madou.notvmodule",
       "url": "https://raw.githubusercontent.com/suyun888/notv-modules-public/main/packages/madou.notvmodule",
-      "size": 305744,
-      "sha256": "b37cb6e4ea694756e9fc2ab5790f8c5210b55fcabea7846efed0e370f212ea9b"
+      "size": 307393,
+      "sha256": "7818250259c186a3213a89feff4fa5f90bab769b68352873bb0642b8e0519a03"
     },
     {
       "id": "tencent",
