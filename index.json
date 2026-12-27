@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "generatedAt": "2026-12-27T04:39:35Z",
+  "generatedAt": "2026-12-27T13:33:23Z",
   "baseURL": "https://raw.githubusercontent.com/suyun888/notv-modules-public/main/packages/",
   "modules": [
     {
@@ -105,11 +105,11 @@
     {
       "id": "tvbox",
       "name": "TVBox 通用源",
-      "version": "0.3.1",
+      "version": "0.3.2",
       "file": "packages/tvbox.notvmodule",
       "url": "https://raw.githubusercontent.com/suyun888/notv-modules-public/main/packages/tvbox.notvmodule",
-      "size": 183584,
-      "sha256": "6a9aafebc71ae97ec566a067910c8bfba42aa9cadc61417995f85b01d3ee9310"
+      "size": 263379,
+      "sha256": "38d09f892fc38d157f4e18336eddb761fc4681dba4a857f0129f9f4873e0f0e6"
     }
   ]
 }
