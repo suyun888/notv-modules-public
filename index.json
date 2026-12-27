@@ -1,16 +1,16 @@
 {
   "format": 1,
-  "generatedAt": "2026-12-27T04:20:41Z",
+  "generatedAt": "2026-12-27T04:23:04Z",
   "baseURL": "https://raw.githubusercontent.com/suyun888/notv-modules-public/main/packages/",
   "modules": [
     {
       "id": "bilibili",
       "name": "*****",
-      "version": "1.0.7",
+      "version": "1.0.8",
       "file": "packages/bilibili.notvmodule",
       "url": "https://raw.githubusercontent.com/suyun888/notv-modules-public/main/packages/bilibili.notvmodule",
-      "size": 342702,
-      "sha256": "d4e22317d5435a6f0b0047bad234c20ed3d51b3a2f00534b0204febd83c98a7a"
+      "size": 343566,
+      "sha256": "05ec50523c253f815dd89990feaceed6314ac075488421ec86741abf37cfd529"
     },
     {
       "id": "hongguo",
@@ -87,11 +87,11 @@
     {
       "id": "notv-ai-pet",
       "name": "*****",
-      "version": "0.2.7",
+      "version": "0.2.8",
       "file": "packages/ai-pet.notvmodule",
       "url": "https://raw.githubusercontent.com/suyun888/notv-modules-public/main/packages/ai-pet.notvmodule",
-      "size": 717077,
-      "sha256": "8b068f8f122aec3d0d9c2c5e4f5be21cdd7dfe9b82439148271c7a1f0a129ace"
+      "size": 714969,
+      "sha256": "77ce70d7878a70b1522aa98c3e40ed6f065fca2ac50453ffef8f4744b4533584"
     },
     {
       "id": "bdj-menu",
@@ -108,8 +108,8 @@
       "version": "0.3.0",
       "file": "packages/tvbox.notvmodule",
       "url": "https://raw.githubusercontent.com/suyun888/notv-modules-public/main/packages/tvbox.notvmodule",
-      "size": 181822,
-      "sha256": "f9c979b9f5628967f123439982f93ea7dfb64d26ef442ced0d121d8659e182ae"
+      "size": 182648,
+      "sha256": "6bbd3471e0126bd4780e22161f51182dd567cc66cabd1e3cc208d7d27e108f89"
     }
   ]
 }

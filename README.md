@@ -14,7 +14,7 @@ Notv tvOS / iOS 的公开模块导入包与索引。模块源码仍保存在私�
 
 | 模块 | 版本 | 类型 | 导入链接 |
 | --- | --- | --- | --- |
-| ***** | 1.0.7 | 视频点播 | https://raw.githubusercontent.com/suyun888/notv-modules-public/main/packages/bilibili.notvmodule |
+| ***** | 1.0.8 | 视频点播 | https://raw.githubusercontent.com/suyun888/notv-modules-public/main/packages/bilibili.notvmodule |
 | ***** | 1.0.2 | 视频点播 | https://raw.githubusercontent.com/suyun888/notv-modules-public/main/packages/hongguo.notvmodule |
 | ***** | 1.2.8 | 视频点播 | https://raw.githubusercontent.com/suyun888/notv-modules-public/main/packages/huangguo.notvmodule |
 | ***** | 1.0.2 | 视频点播 | https://raw.githubusercontent.com/suyun888/notv-modules-public/main/packages/hentaimama.notvmodule |
@@ -23,7 +23,7 @@ Notv tvOS / iOS 的公开模块导入包与索引。模块源码仍保存在私�
 | ***** | 1.0.9 | 视频点播 | https://raw.githubusercontent.com/suyun888/notv-modules-public/main/packages/tencent.notvmodule |
 | ***** | 1.2.0 | 音乐 | https://raw.githubusercontent.com/suyun888/notv-modules-public/main/packages/music.notvmodule |
 | ***** | 1.1.0 | 视频点播 | https://raw.githubusercontent.com/suyun888/notv-modules-public/main/packages/xptv.notvmodule |
-| ***** | 0.2.7 | 人工智能陪看 | https://raw.githubusercontent.com/suyun888/notv-modules-public/main/packages/ai-pet.notvmodule |
+| ***** | 0.2.8 | 人工智能陪看 | https://raw.githubusercontent.com/suyun888/notv-modules-public/main/packages/ai-pet.notvmodule |
 | bdj-menu | 0.3.0 | 蓝光菜单（实验） | https://raw.githubusercontent.com/suyun888/notv-modules-public/main/packages/bdj-menu.notvmodule |
 | TVBox 通用源 | 0.3.0 | 视频点播 | https://raw.githubusercontent.com/suyun888/notv-modules-public/main/packages/tvbox.notvmodule |
 
