@@ -1,16 +1,16 @@
 {
   "format": 1,
-  "generatedAt": "2026-12-27T16:05:01Z",
+  "generatedAt": "2026-12-29T13:55:35Z",
   "baseURL": "https://raw.githubusercontent.com/suyun888/notv-modules-public/main/packages/",
   "modules": [
     {
       "id": "bilibili",
       "name": "*****",
-      "version": "1.0.8",
+      "version": "1.0.9",
       "file": "packages/bilibili.notvmodule",
       "url": "https://raw.githubusercontent.com/suyun888/notv-modules-public/main/packages/bilibili.notvmodule",
-      "size": 343566,
-      "sha256": "05ec50523c253f815dd89990feaceed6314ac075488421ec86741abf37cfd529"
+      "size": 346275,
+      "sha256": "d41e80c86a53f304e834e1bbdc77b59b1d857666d458de80e75c52a866f04a69"
     },
     {
       "id": "hongguo",
@@ -60,11 +60,11 @@
     {
       "id": "tencent",
       "name": "*****",
-      "version": "1.0.9",
+      "version": "1.0.10",
       "file": "packages/tencent.notvmodule",
       "url": "https://raw.githubusercontent.com/suyun888/notv-modules-public/main/packages/tencent.notvmodule",
-      "size": 359761,
-      "sha256": "7f35ef01cf69755e503c48793edbb6972dd773f9b6818ed92fd40e23ec218bb4"
+      "size": 359522,
+      "sha256": "1f6af932dad0209fcf23ef4c0e9fd7ee6a298d587c33a01108cf9b83d50cd63c"
     },
     {
       "id": "music",
