@@ -5,6 +5,7 @@ Notv tvOS / iOS 的公开模块导入包与索引。模块源码仍保存在私�
 公开包默认直连各模块原始上游域名，不内嵌 RENNET 中转。需要代理时，在 Notv 的模块设置里为对应模块填写 HTTP 代理地址（`http://主机:端口`），模块自己的请求会走该代理。
 
 - `mytv` 不发布，因此本仓库不包含 mytv 模块包。
+- `madou` 1.0.9 和 `huangguo` 1.2.9 在模块内自动以 8、12、16 路预取 HLS 分片，支持直连和已配置的中转。更新模块即可，不需要更新 App。播放器显示的是本机请求数，不是模块上游预取数。
 - `bilibili` 1.0.9 在缺少 PyCryptodome 时使用 NOTV 内置的系统加密接口完成续期，兼容压缩和嵌套标签的续期页。
 - `tencent` 1.0.10 跳过缺少播放地址的画质项，支持同一响应中的备用地址，并单独提示上游的 80.18 限制。两个模块在重载或停用时都会停止旧的续期任务。
 - ***** 1.0.7 与 ***** 1.0.9 随包携带 CA 根证书，修复 tvOS 上嵌入 Python 校验证书失败导致的「无法连接网络」。***** 会员最高清晰度（1080P+/4K）通过模块本机 HLS 代理输出，播放拉取并发调整为 4 路；***** 自动选择片源最高可用清晰度，并在模块内通过本机 MP4 中转按 4 路并发拉取，同一秒的弹幕按亚秒级依次滑入。两个模块的账号检测遇到短暂网络故障时自动重试，并回退到 24 小时内最近一次成功状态。***** QQ 与微信登录二维码遇到短暂网络故障或服务端异常时自动重试；***** 登录二维码放宽单次等待，沿用已缓存的访客 Cookie，遇到风控拒绝时补取访客 Cookie 重试，并把连接中断类协议错误纳入重试。
@@ -19,10 +20,10 @@ Notv tvOS / iOS 的公开模块导入包与索引。模块源码仍保存在私�
 | --- | --- | --- | --- |
 | ***** | 1.0.9 | 视频点播 | https://raw.githubusercontent.com/suyun888/notv-modules-public/main/packages/bilibili.notvmodule |
 | ***** | 1.0.2 | 视频点播 | https://raw.githubusercontent.com/suyun888/notv-modules-public/main/packages/hongguo.notvmodule |
-| ***** | 1.2.8 | 视频点播 | https://raw.githubusercontent.com/suyun888/notv-modules-public/main/packages/huangguo.notvmodule |
+| ***** | 1.2.9 | 视频点播 | https://raw.githubusercontent.com/suyun888/notv-modules-public/main/packages/huangguo.notvmodule |
 | ***** | 1.0.2 | 视频点播 | https://raw.githubusercontent.com/suyun888/notv-modules-public/main/packages/hentaimama.notvmodule |
 | ***** | 1.3.2 | 直播 | https://raw.githubusercontent.com/suyun888/notv-modules-public/main/packages/huya.notvmodule |
-| ***** | 1.0.8 | 视频点播 | https://raw.githubusercontent.com/suyun888/notv-modules-public/main/packages/madou.notvmodule |
+| ***** | 1.0.9 | 视频点播 | https://raw.githubusercontent.com/suyun888/notv-modules-public/main/packages/madou.notvmodule |
 | ***** | 1.0.10 | 视频点播 | https://raw.githubusercontent.com/suyun888/notv-modules-public/main/packages/tencent.notvmodule |
 | ***** | 1.2.0 | 音乐 | https://raw.githubusercontent.com/suyun888/notv-modules-public/main/packages/music.notvmodule |
 | ***** | 1.1.0 | 视频点播 | https://raw.githubusercontent.com/suyun888/notv-modules-public/main/packages/xptv.notvmodule |
