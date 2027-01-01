@@ -10,7 +10,7 @@ Notv tvOS / iOS 的公开模块导入包与索引。模块源码仍保存在私�
 - `tencent` 1.0.10 跳过缺少播放地址的画质项，支持同一响应中的备用地址，并单独提示上游的 80.18 限制。两个模块在重载或停用时都会停止旧的续期任务。
 - ***** 1.0.7 与 ***** 1.0.9 随包携带 CA 根证书，修复 tvOS 上嵌入 Python 校验证书失败导致的「无法连接网络」。***** 会员最高清晰度（1080P+/4K）通过模块本机 HLS 代理输出，播放拉取并发调整为 4 路；***** 自动选择片源最高可用清晰度，并在模块内通过本机 MP4 中转按 4 路并发拉取，同一秒的弹幕按亚秒级依次滑入。两个模块的账号检测遇到短暂网络故障时自动重试，并回退到 24 小时内最近一次成功状态。***** QQ 与微信登录二维码遇到短暂网络故障或服务端异常时自动重试；***** 登录二维码放宽单次等待，沿用已缓存的访客 Cookie，遇到风控拒绝时补取访客 Cookie 重试，并把连接中断类协议错误纳入重试。
 - `tvbox` 0.3.3 修复 Type-3 猫源把无后缀、PHP 地址的 HLS 或 MP4 误判为不可播放的问题。新识别的 TS 播放列表优先使用 MPV，改善部分 HEVC 线路有声无画的问题。遇到网页、空地址或连接失败会提示原因。已配置的 `cat/index.js.md5` 或 `api.json` 可继续使用。适用于 NOTV 2.2.1 的 Apple TV 191、iPhone／iPad 192。
-- `music` 为独立音乐模块，模块自行请求上游并通过本地流接口输出音频；在模块详情配置 HTTP 代理后，搜索、取链与音频数据均走该代理。
+- `music` 1.3.0 修复影视说明导致的歌名误判和过期地址重试。启动时及运行期间每 15 分钟检查 GitHub 上的酷我、QQ 音源规则，只读取已支持的接口参数，不执行远端脚本；同步失败沿用上次配置。同步、搜索、取链和本地音频流均使用模块的 HTTP 代理设置。
 - `xptv` 1.1.0 将 17 个 MacCMS 站点聚合为单入口：搜索与分类跨站合并去重，详情按站点列出可用/失效线路并在打开时抽样探活首集地址；使用原 MacCMS 上游源与用户代理，不再固定经 RENNET 中转。
 - ***** 0.2.7 随包提供人设、复盘指令和头像画面，图标样式由模块声明，不再与 App 绑定。tvOS 2.1.6 (130) 起，在「设置 → 模块 → ***** → 配置」填写模型接口、模型名和 API Key。模块详情中的代理应用于模型请求和连接测试。
 
@@ -25,7 +25,7 @@ Notv tvOS / iOS 的公开模块导入包与索引。模块源码仍保存在私�
 | ***** | 1.3.2 | 直播 | https://raw.githubusercontent.com/suyun888/notv-modules-public/main/packages/huya.notvmodule |
 | ***** | 1.0.9 | 视频点播 | https://raw.githubusercontent.com/suyun888/notv-modules-public/main/packages/madou.notvmodule |
 | ***** | 1.0.10 | 视频点播 | https://raw.githubusercontent.com/suyun888/notv-modules-public/main/packages/tencent.notvmodule |
-| ***** | 1.2.0 | 音乐 | https://raw.githubusercontent.com/suyun888/notv-modules-public/main/packages/music.notvmodule |
+| ***** | 1.3.0 | 音乐 | https://raw.githubusercontent.com/suyun888/notv-modules-public/main/packages/music.notvmodule |
 | ***** | 1.1.0 | 视频点播 | https://raw.githubusercontent.com/suyun888/notv-modules-public/main/packages/xptv.notvmodule |
 | ***** | 0.2.8 | 人工智能陪看 | https://raw.githubusercontent.com/suyun888/notv-modules-public/main/packages/ai-pet.notvmodule |
 | bdj-menu | 0.3.0 | 蓝光菜单（实验） | https://raw.githubusercontent.com/suyun888/notv-modules-public/main/packages/bdj-menu.notvmodule |
