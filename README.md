@@ -10,6 +10,7 @@ https://raw.githubusercontent.com/suyun888/notv-modules-public/main/index.json
 
 ## tvOS 3.0 模块更新
 
+- `ai-pet` 0.3.0 改为按场景接台词、弹幕与短评，区分玩笑、猜测和已播内容，减少凭空点名与剧透。更新后请按提示重新授权。语气预览、气泡换边和播放时的原文核验需配套新版 tvOS 客户端。
 - `music` 1.5.1 按来源区分歌单标签、单曲榜单、专辑地区和歌手分类。单曲一次只选一个榜单，可叠加语种；歌手可按首字母筛选。需要支持新版分类页的客户端。
 - `music` 1.5.0 新增歌单、单曲、专辑、歌手四类目录，按内容类型提供地区、语种、风格等条件。支持新版分类页的 Apple TV 客户端可聚焦切换、下移收起筛选、自动加载下一页。旧客户端继续显示横排栏目，更新模块不会改变遥控器交互。
 - `music` 1.4.0 新增歌曲热评汇总。支持此功能的客户端在播放页自动滚动展示，评论末尾注明来源。旧版客户端可正常播放，但只更新模块不会出现热评栏。
@@ -43,7 +44,7 @@ https://raw.githubusercontent.com/suyun888/notv-modules-public/main/index.json
 | ***** | 1.1.0 | 视频点播 | https://raw.githubusercontent.com/suyun888/notv-modules-public/main/packages/tencent.notvmodule |
 | ***** | 1.5.1 | 音乐 | https://raw.githubusercontent.com/suyun888/notv-modules-public/main/packages/music.notvmodule |
 | ***** | 1.2.0 | 视频点播 | https://raw.githubusercontent.com/suyun888/notv-modules-public/main/packages/xptv.notvmodule |
-| ***** | 0.2.9 | 人工智能陪看 | https://raw.githubusercontent.com/suyun888/notv-modules-public/main/packages/ai-pet.notvmodule |
+| ***** | 0.3.0 | 人工智能陪看 | https://raw.githubusercontent.com/suyun888/notv-modules-public/main/packages/ai-pet.notvmodule |
 | bdj-menu | 0.3.1 | 蓝光菜单（实验） | https://raw.githubusercontent.com/suyun888/notv-modules-public/main/packages/bdj-menu.notvmodule |
 | TVBox 通用源 | 0.4.0 | 视频点播 | https://raw.githubusercontent.com/suyun888/notv-modules-public/main/packages/tvbox.notvmodule |
 

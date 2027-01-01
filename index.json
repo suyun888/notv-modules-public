@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "generatedAt": "2027-01-01T17:07:54Z",
+  "generatedAt": "2027-01-01T19:53:40Z",
   "baseURL": "https://raw.githubusercontent.com/suyun888/notv-modules-public/main/packages/",
   "modules": [
     {
@@ -87,11 +87,11 @@
     {
       "id": "notv-ai-pet",
       "name": "*****",
-      "version": "0.2.9",
+      "version": "0.3.0",
       "file": "packages/ai-pet.notvmodule",
       "url": "https://raw.githubusercontent.com/suyun888/notv-modules-public/main/packages/ai-pet.notvmodule",
-      "size": 714921,
-      "sha256": "8ebd42f48311f0b8e315f4517b4435a91e06d9683224de99f8b7fa202e7502d8"
+      "size": 713785,
+      "sha256": "d14f834072fb4be5579701b058c3794a78752f0209d197a319b09870556d58a1"
     },
     {
       "id": "bdj-menu",
