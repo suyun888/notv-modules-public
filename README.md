@@ -2,9 +2,22 @@
 
 Notv tvOS / iOS 的公开模块导入包与索引。模块源码仍保存在私有仓库维护；这里提供可直接导入的 `.notvmodule` 包、版本号、大小与 SHA-256。
 
-公开包默认直连各模块原始上游域名，不内嵌 RENNET 中转。需要代理时，在 Notv 的模块设置里为对应模块填写 HTTP 代理地址（`http://主机:端口`），模块自己的请求会走该代理。
+**第一次用？先看[安装与逐模块教程](使用教程.md)**，再在 NOTV 的「设置 → 模块中心 → 模块仓库 → 添加仓库」粘贴：
+
+```text
+https://raw.githubusercontent.com/suyun888/notv-modules-public/main/index.json
+```
+
+## tvOS 3.0 模块更新
+
+- 7 个单站点播入口使用 NOTV 原生推荐横幅、分类、筛选和海报网格，提供「使用教程」、失败重试和空结果指引。两个分级入口先显示成年提示，不是家长锁。
+- 直播频道去重，旧频道表和音乐栏目使用缓存时会标识。TVBox 首次进入可直接配置；已验证的 HTTPS 单订阅在读取列表时按 6 小时检查，仅自动接受原来源范围内的 Type-0/1/4 数据站。
+- 陪看在模块中心配置并授权；原盘菜单属于实验功能，从兼容光盘的蓝光菜单进入。专用页面继续由 NOTV 绘制。本轮界面以 Apple TV 的 3.0 为准，旧版及其他平台显示可能不同。
+- 新装 3.0 的全局「自动更新」默认关闭。需要自动升级时请手动打开；「检查更新」用于立即检查。刷新目录与下载新模块是不同操作。公开包默认不带个人服务地址，模块代理仅影响接入该代理的请求。
 
 - `mytv` 不发布，因此本仓库不包含 mytv 模块包。
+
+### 历史变更（非当前版本号，当前版本见表格）
 - `madou` 1.0.9 和 `huangguo` 1.2.9 在模块内自动以 8、12、16 路预取 HLS 分片，支持直连和已配置的中转。更新模块即可，不需要更新 App。播放器显示的是本机请求数，不是模块上游预取数。
 - `bilibili` 1.0.9 在缺少 PyCryptodome 时使用 NOTV 内置的系统加密接口完成续期，兼容压缩和嵌套标签的续期页。
 - `tencent` 1.0.10 跳过缺少播放地址的画质项，支持同一响应中的备用地址，并单独提示上游的 80.18 限制。两个模块在重载或停用时都会停止旧的续期任务。
@@ -18,18 +31,18 @@ Notv tvOS / iOS 的公开模块导入包与索引。模块源码仍保存在私�
 
 | 模块 | 版本 | 类型 | 导入链接 |
 | --- | --- | --- | --- |
-| ***** | 1.0.9 | 视频点播 | https://raw.githubusercontent.com/suyun888/notv-modules-public/main/packages/bilibili.notvmodule |
-| ***** | 1.0.2 | 视频点播 | https://raw.githubusercontent.com/suyun888/notv-modules-public/main/packages/hongguo.notvmodule |
-| ***** | 1.2.9 | 视频点播 | https://raw.githubusercontent.com/suyun888/notv-modules-public/main/packages/huangguo.notvmodule |
-| ***** | 1.0.2 | 视频点播 | https://raw.githubusercontent.com/suyun888/notv-modules-public/main/packages/hentaimama.notvmodule |
-| ***** | 1.3.2 | 直播 | https://raw.githubusercontent.com/suyun888/notv-modules-public/main/packages/huya.notvmodule |
-| ***** | 1.0.9 | 视频点播 | https://raw.githubusercontent.com/suyun888/notv-modules-public/main/packages/madou.notvmodule |
-| ***** | 1.0.10 | 视频点播 | https://raw.githubusercontent.com/suyun888/notv-modules-public/main/packages/tencent.notvmodule |
-| ***** | 1.3.0 | 音乐 | https://raw.githubusercontent.com/suyun888/notv-modules-public/main/packages/music.notvmodule |
-| ***** | 1.1.0 | 视频点播 | https://raw.githubusercontent.com/suyun888/notv-modules-public/main/packages/xptv.notvmodule |
-| ***** | 0.2.8 | 人工智能陪看 | https://raw.githubusercontent.com/suyun888/notv-modules-public/main/packages/ai-pet.notvmodule |
-| bdj-menu | 0.3.0 | 蓝光菜单（实验） | https://raw.githubusercontent.com/suyun888/notv-modules-public/main/packages/bdj-menu.notvmodule |
-| TVBox 通用源 | 0.3.3 | 视频点播 | https://raw.githubusercontent.com/suyun888/notv-modules-public/main/packages/tvbox.notvmodule |
+| ***** | 1.1.0 | 视频点播 | https://raw.githubusercontent.com/suyun888/notv-modules-public/main/packages/bilibili.notvmodule |
+| ***** | 1.1.0 | 视频点播 | https://raw.githubusercontent.com/suyun888/notv-modules-public/main/packages/hongguo.notvmodule |
+| ***** | 1.3.0 | 视频点播 | https://raw.githubusercontent.com/suyun888/notv-modules-public/main/packages/huangguo.notvmodule |
+| ***** | 1.1.0 | 视频点播 | https://raw.githubusercontent.com/suyun888/notv-modules-public/main/packages/hentaimama.notvmodule |
+| ***** | 1.4.0 | 直播 | https://raw.githubusercontent.com/suyun888/notv-modules-public/main/packages/huya.notvmodule |
+| ***** | 1.1.0 | 视频点播 | https://raw.githubusercontent.com/suyun888/notv-modules-public/main/packages/madou.notvmodule |
+| ***** | 1.1.0 | 视频点播 | https://raw.githubusercontent.com/suyun888/notv-modules-public/main/packages/tencent.notvmodule |
+| ***** | 1.3.1 | 音乐 | https://raw.githubusercontent.com/suyun888/notv-modules-public/main/packages/music.notvmodule |
+| ***** | 1.2.0 | 视频点播 | https://raw.githubusercontent.com/suyun888/notv-modules-public/main/packages/xptv.notvmodule |
+| ***** | 0.2.9 | 人工智能陪看 | https://raw.githubusercontent.com/suyun888/notv-modules-public/main/packages/ai-pet.notvmodule |
+| bdj-menu | 0.3.1 | 蓝光菜单（实验） | https://raw.githubusercontent.com/suyun888/notv-modules-public/main/packages/bdj-menu.notvmodule |
+| TVBox 通用源 | 0.4.0 | 视频点播 | https://raw.githubusercontent.com/suyun888/notv-modules-public/main/packages/tvbox.notvmodule |
 
 也可以在 Notv 的模块管理里填入对应 `.notvmodule` 链接导入；已启用自动更新的模块会在版本提高时从同一仓库更新。
 
