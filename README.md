@@ -10,6 +10,7 @@ https://raw.githubusercontent.com/suyun888/notv-modules-public/main/index.json
 
 ## tvOS 3.0 模块更新
 
+- `music` 1.5.0 新增歌单、单曲、专辑、歌手四类目录，按内容类型提供地区、语种、风格等条件。支持新版分类页的 Apple TV 客户端可聚焦切换、下移收起筛选、自动加载下一页。旧客户端继续显示横排栏目，更新模块不会改变遥控器交互。
 - `music` 1.4.0 新增歌曲热评汇总。支持此功能的客户端在播放页自动滚动展示，评论末尾注明来源。旧版客户端可正常播放，但只更新模块不会出现热评栏。
 - 7 个单站点播入口使用 NOTV 原生推荐横幅、分类、筛选和海报网格，提供「使用教程」、失败重试和空结果指引。两个分级入口先显示成年提示，不是家长锁。
 - 直播频道去重，旧频道表和音乐栏目使用缓存时会标识。TVBox 首次进入可直接配置；已验证的 HTTPS 单订阅在读取列表时按 6 小时检查，仅自动接受原来源范围内的 Type-0/1/4 数据站。
@@ -39,7 +40,7 @@ https://raw.githubusercontent.com/suyun888/notv-modules-public/main/index.json
 | ***** | 1.4.0 | 直播 | https://raw.githubusercontent.com/suyun888/notv-modules-public/main/packages/huya.notvmodule |
 | ***** | 1.1.0 | 视频点播 | https://raw.githubusercontent.com/suyun888/notv-modules-public/main/packages/madou.notvmodule |
 | ***** | 1.1.0 | 视频点播 | https://raw.githubusercontent.com/suyun888/notv-modules-public/main/packages/tencent.notvmodule |
-| ***** | 1.4.0 | 音乐 | https://raw.githubusercontent.com/suyun888/notv-modules-public/main/packages/music.notvmodule |
+| ***** | 1.5.0 | 音乐 | https://raw.githubusercontent.com/suyun888/notv-modules-public/main/packages/music.notvmodule |
 | ***** | 1.2.0 | 视频点播 | https://raw.githubusercontent.com/suyun888/notv-modules-public/main/packages/xptv.notvmodule |
 | ***** | 0.2.9 | 人工智能陪看 | https://raw.githubusercontent.com/suyun888/notv-modules-public/main/packages/ai-pet.notvmodule |
 | bdj-menu | 0.3.1 | 蓝光菜单（实验） | https://raw.githubusercontent.com/suyun888/notv-modules-public/main/packages/bdj-menu.notvmodule |
