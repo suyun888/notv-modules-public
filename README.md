@@ -14,7 +14,7 @@ https://raw.githubusercontent.com/suyun888/notv-modules-public/main/index.json
 - `music` 1.5.1 按来源区分歌单标签、单曲榜单、专辑地区和歌手分类。单曲一次只选一个榜单，可叠加语种；歌手可按首字母筛选。需要支持新版分类页的客户端。
 - `music` 1.5.0 新增歌单、单曲、专辑、歌手四类目录，按内容类型提供地区、语种、风格等条件。支持新版分类页的 Apple TV 客户端可聚焦切换、下移收起筛选、自动加载下一页。旧客户端继续显示横排栏目，更新模块不会改变遥控器交互。
 - `music` 1.4.0 新增歌曲热评汇总。支持此功能的客户端在播放页自动滚动展示，评论末尾注明来源。旧版客户端可正常播放，但只更新模块不会出现热评栏。
-- 7 个单站点播入口使用 NOTV 原生推荐横幅、分类、筛选和海报网格，提供「使用教程」、失败重试和空结果指引。两个分级入口先显示成年提示，不是家长锁。
+- 7 个点播模块的顶部推荐海报只展示节目信息，详情从节目卡片进入，搜索保留在右上角。新版 tvOS 可从模块详情查看使用教程，并在模块代理地址留空时使用已开启的全局代理。两个分级入口仍要求确认。
 - 直播频道去重，旧频道表和音乐栏目使用缓存时会标识。TVBox 首次进入可直接配置；已验证的 HTTPS 单订阅在读取列表时按 6 小时检查，仅自动接受原来源范围内的 Type-0/1/4 数据站。
 - 陪看在模块中心配置并授权；原盘菜单属于实验功能，从兼容光盘的蓝光菜单进入。专用页面继续由 NOTV 绘制。本轮界面以 Apple TV 的 3.0 为准，旧版及其他平台显示可能不同。
 - 新装 3.0 的全局「自动更新」默认关闭。需要自动升级时请手动打开；「检查更新」用于立即检查。刷新目录与下载新模块是不同操作。公开包默认不带个人服务地址，模块代理仅影响接入该代理的请求。
@@ -35,15 +35,15 @@ https://raw.githubusercontent.com/suyun888/notv-modules-public/main/index.json
 
 | 模块 | 版本 | 类型 | 导入链接 |
 | --- | --- | --- | --- |
-| ***** | 1.1.0 | 视频点播 | https://raw.githubusercontent.com/suyun888/notv-modules-public/main/packages/bilibili.notvmodule |
-| ***** | 1.1.0 | 视频点播 | https://raw.githubusercontent.com/suyun888/notv-modules-public/main/packages/hongguo.notvmodule |
-| ***** | 1.3.0 | 视频点播 | https://raw.githubusercontent.com/suyun888/notv-modules-public/main/packages/huangguo.notvmodule |
-| ***** | 1.1.0 | 视频点播 | https://raw.githubusercontent.com/suyun888/notv-modules-public/main/packages/hentaimama.notvmodule |
+| ***** | 1.1.1 | 视频点播 | https://raw.githubusercontent.com/suyun888/notv-modules-public/main/packages/bilibili.notvmodule |
+| ***** | 1.1.1 | 视频点播 | https://raw.githubusercontent.com/suyun888/notv-modules-public/main/packages/hongguo.notvmodule |
+| ***** | 1.3.1 | 视频点播 | https://raw.githubusercontent.com/suyun888/notv-modules-public/main/packages/huangguo.notvmodule |
+| ***** | 1.1.1 | 视频点播 | https://raw.githubusercontent.com/suyun888/notv-modules-public/main/packages/hentaimama.notvmodule |
 | ***** | 1.4.0 | 直播 | https://raw.githubusercontent.com/suyun888/notv-modules-public/main/packages/huya.notvmodule |
-| ***** | 1.1.0 | 视频点播 | https://raw.githubusercontent.com/suyun888/notv-modules-public/main/packages/madou.notvmodule |
-| ***** | 1.1.0 | 视频点播 | https://raw.githubusercontent.com/suyun888/notv-modules-public/main/packages/tencent.notvmodule |
+| ***** | 1.1.1 | 视频点播 | https://raw.githubusercontent.com/suyun888/notv-modules-public/main/packages/madou.notvmodule |
+| ***** | 1.1.1 | 视频点播 | https://raw.githubusercontent.com/suyun888/notv-modules-public/main/packages/tencent.notvmodule |
 | ***** | 1.5.1 | 音乐 | https://raw.githubusercontent.com/suyun888/notv-modules-public/main/packages/music.notvmodule |
-| ***** | 1.2.0 | 视频点播 | https://raw.githubusercontent.com/suyun888/notv-modules-public/main/packages/xptv.notvmodule |
+| ***** | 1.2.1 | 视频点播 | https://raw.githubusercontent.com/suyun888/notv-modules-public/main/packages/xptv.notvmodule |
 | ***** | 0.3.0 | 人工智能陪看 | https://raw.githubusercontent.com/suyun888/notv-modules-public/main/packages/ai-pet.notvmodule |
 | bdj-menu | 0.3.1 | 蓝光菜单（实验） | https://raw.githubusercontent.com/suyun888/notv-modules-public/main/packages/bdj-menu.notvmodule |
 | TVBox 通用源 | 0.4.0 | 视频点播 | https://raw.githubusercontent.com/suyun888/notv-modules-public/main/packages/tvbox.notvmodule |
